@@ -1,0 +1,22 @@
+{
+  "wheel_id": 976,
+  "structure": "umbrella",
+  "slug": "melbournewestkitchenrenovation-153",
+  "project": "kitchen-renovations-melbourne-west-warranty-da4764b6fb4c0fc7520",
+  "parent_t1_ref": "melbournewestkitchenrenovation-012",
+  "node_role": "buffer",
+  "money_target": "melbournewestkitchenrenovation.com.au",
+  "primary_kw": "kitchen renovations melbourne west warranty",
+  "intended_url": "https://sitesau.github.io/melbournewestkitchenrenovation-153/",
+  "tier": "T2",
+  "writeback_nonce": "d586e0ccf04d11b9",
+  "links": [
+    {
+      "target_url": "https://cloudsites-hub.pages.dev/sites-01/kitchen-renovations-melbourne-west-012/",
+      "anchor": "the full guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "generic"
+    }
+  ]
+}
